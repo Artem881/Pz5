@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Pz5Task1/Pz5Task1.vcxproj" Id="b376ec8c-376e-4fc2-b47e-06a05e4b0460" />
+  <Project Path="Pz5Task2/Pz5Task2.vcxproj" Id="1036951d-f809-4701-b6a8-4781618ca750" />
+  <Project Path="Pz5Task3/Pz5Task3.vcxproj" Id="0b261317-22aa-4533-9ebc-7b5828f6e65b" />
+</Solution>
